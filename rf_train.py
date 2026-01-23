@@ -76,14 +76,13 @@ rf_pipeline.fit(X_train,y_train)
 
 y_pred = rf_pipeline.predict(X_test)
 
-from sklearn.metrics import accuracy_score, classification_report
+from sklearn.metrics import accuracy_score
 
 acc = accuracy_score(y_test,y_pred)
 print(acc)
 
 from sklearn.model_selection import cross_val_score 
 
-# 5 fold cv
 
 cv_scores = cross_val_score( rf_pipeline,X_train,y_train,cv=5, scoring='accuracy' )
 
